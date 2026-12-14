@@ -1,0 +1,646 @@
+{
+ "月": [
+  "月",
+  "/"
+ ],
+ "日（": [
+  "日（",
+  " ("
+ ],
+ "日": [
+  "日",
+  "Sun"
+ ],
+ "火": [
+  "二",
+  "Tue"
+ ],
+ "水": [
+  "三",
+  "Wed"
+ ],
+ "木": [
+  "四",
+  "Thu"
+ ],
+ "金": [
+  "五",
+  "Fri"
+ ],
+ "土": [
+  "六",
+  "Sat"
+ ],
+ "位置未確定": [
+  "位置待定",
+  "Unmapped: "
+ ],
+ "会場": [
+  "个会场",
+  " venues"
+ ],
+ "駅を表示": [
+  "个车站",
+  " stations"
+ ],
+ "会場を表示": [
+  "个会场",
+  " venues"
+ ],
+ "会場・": [
+  "个会场·",
+  " venues · "
+ ],
+ "作品": [
+  "件作品",
+  " works"
+ ],
+ "千葉大学": [
+  "千叶大学",
+  "Chiba U."
+ ],
+ "墨田": [
+  "墨田",
+  "Sumida"
+ ],
+ "12月13日 10:00 集合": [
+  "12月13日 10:00 集合",
+  "Dec 13, meet at 10:00"
+ ],
+ "10:00 集合": [
+  "10:00 集合",
+  "Meet 10:00"
+ ],
+ "立花大正民家園": [
+  "立花大正民家园",
+  "Taisho Minkaen"
+ ],
+ "会場カードを閉じる": [
+  "关闭会场卡片",
+  "Close venue card"
+ ],
+ "作品を見る": [
+  "查看作品",
+  "Works"
+ ],
+ "詳細を閉じる": [
+  "关闭详情",
+  "Close details"
+ ],
+ "近接するピンをまとめて表示": [
+  "邻近标记已合并",
+  "Nearby pins grouped"
+ ],
+ "この周辺の会場": [
+  "附近会场",
+  "Nearby venues"
+ ],
+ "会場を選ぶと、作品と開場日時を確認できます。": [
+  "选择会场查看作品和开放时间。",
+  "Select a venue for works and hours."
+ ],
+ "この周辺の": [
+  "附近有",
+  "Nearby: "
+ ],
+ "会場を選んで作品を確認できます": [
+  "选择会场查看作品",
+  "Select a venue to see works"
+ ],
+ "会場を選ぶ": [
+  "选择会场",
+  "Venues"
+ ],
+ "「行きたい」に保存しました": [
+  "已加入想去",
+  "Saved"
+ ],
+ "「行きたい」から外しました": [
+  "已从想去移除",
+  "Removed from saved"
+ ],
+ "押上": [
+  "押上",
+  "Oshiage"
+ ],
+ "京成押上線・都営浅草線・半蔵門線・東武スカイツリーライン": [
+  "京成押上线、都营浅草线、半藏门线、东武晴空塔线",
+  "Keisei Oshiage, Toei Asakusa, Hanzomon, Tobu Skytree"
+ ],
+ "錦糸町": [
+  "锦丝町",
+  "Kinshicho"
+ ],
+ "JR総武線（各駅停車・快速）・半蔵門線": [
+  "JR总武线（各站停车、快速）、半藏门线",
+  "JR Sobu Local & Rapid, Hanzomon"
+ ],
+ "両国": [
+  "两国",
+  "Ryogoku"
+ ],
+ "JR総武線（各駅停車）・都営大江戸線": [
+  "JR总武线（各站停车）、都营大江户线",
+  "JR Sobu Local, Toei Oedo"
+ ],
+ "曳舟": [
+  "曳舟",
+  "Hikifune"
+ ],
+ "東武スカイツリーライン・東武亀戸線": [
+  "东武晴空塔线、东武龟户线",
+  "Tobu Skytree, Tobu Kameido"
+ ],
+ "京成曳舟": [
+  "京成曳舟",
+  "Keisei Hikifune"
+ ],
+ "京成押上線": [
+  "京成押上线",
+  "Keisei Oshiage"
+ ],
+ "東向島": [
+  "东向岛",
+  "Higashi-mukojima"
+ ],
+ "東武スカイツリーライン": [
+  "东武晴空塔线",
+  "Tobu Skytree"
+ ],
+ "鐘ヶ淵": [
+  "钟渊",
+  "Kanegafuchi"
+ ],
+ "小村井": [
+  "小村井",
+  "Omurai"
+ ],
+ "東武亀戸線": [
+  "东武龟户线",
+  "Tobu Kameido"
+ ],
+ "東あずま": [
+  "东吾妻",
+  "Higashi-azuma"
+ ],
+ "八広": [
+  "八广",
+  "Yahiro"
+ ],
+ "本所吾妻橋": [
+  "本所吾妻桥",
+  "Honjo-azumabashi"
+ ],
+ "都営浅草線": [
+  "都营浅草线",
+  "Toei Asakusa"
+ ],
+ "菊川": [
+  "菊川",
+  "Kikukawa"
+ ],
+ "都営新宿線": [
+  "都营新宿线",
+  "Toei Shinjuku"
+ ],
+ "とうきょうスカイツリー": [
+  "东京晴空塔",
+  "Tokyo Skytree"
+ ],
+ "浅草": [
+  "浅草",
+  "Asakusa"
+ ],
+ "東武スカイツリーライン・銀座線・都営浅草線": [
+  "东武晴空塔线、银座线、都营浅草线",
+  "Tobu Skytree, Ginza, Toei Asakusa"
+ ],
+ "浅草（TX）": [
+  "浅草（TX）",
+  "Asakusa (TX)"
+ ],
+ "つくばエクスプレス": [
+  "筑波快线",
+  "Tsukuba Express"
+ ],
+ "蔵前": [
+  "藏前",
+  "Kuramae"
+ ],
+ "都営浅草線・都営大江戸線": [
+  "都营浅草线、都营大江户线",
+  "Toei Asakusa, Toei Oedo"
+ ],
+ "森下": [
+  "森下",
+  "Morishita"
+ ],
+ "都営新宿線・都営大江戸線": [
+  "都营新宿线、都营大江户线",
+  "Toei Shinjuku, Toei Oedo"
+ ],
+ "住吉": [
+  "住吉",
+  "Sumiyoshi"
+ ],
+ "都営新宿線・半蔵門線": [
+  "都营新宿线、半藏门线",
+  "Toei Shinjuku, Hanzomon"
+ ],
+ "西大島": [
+  "西大岛",
+  "Nishi-ojima"
+ ],
+ "大島": [
+  "大岛",
+  "Ojima"
+ ],
+ "亀戸": [
+  "龟户",
+  "Kameido"
+ ],
+ "JR総武線（各駅停車）・東武亀戸線": [
+  "JR总武线（各站停车）、东武龟户线",
+  "JR Sobu Local, Tobu Kameido"
+ ],
+ "亀戸水神": [
+  "龟户水神",
+  "Kameidosuijin"
+ ],
+ "平井": [
+  "平井",
+  "Hirai"
+ ],
+ "JR総武線（各駅停車）": [
+  "JR总武线（各站停车）",
+  "JR Sobu Local"
+ ],
+ "四ツ木": [
+  "四木",
+  "Yotsugi"
+ ],
+ "南千住": [
+  "南千住",
+  "Minami-senju"
+ ],
+ "JR常磐線・日比谷線・つくばエクスプレス": [
+  "JR常磐线、日比谷线、筑波快线",
+  "JR Joban, Hibiya, Tsukuba Express"
+ ],
+ "堀切": [
+  "堀切",
+  "Horikiri"
+ ],
+ "三ノ輪": [
+  "三之轮",
+  "Minowa"
+ ],
+ "日比谷線": [
+  "日比谷线",
+  "Hibiya"
+ ],
+ "三ノ輪橋": [
+  "三之轮桥",
+  "Minowabashi"
+ ],
+ "東京さくらトラム（都電荒川線）": [
+  "东京樱花电车（都电荒川线）",
+  "Tokyo Sakura Tram (Toden Arakawa)"
+ ],
+ "浅草橋": [
+  "浅草桥",
+  "Asakusabashi"
+ ],
+ "JR総武線（各駅停車）・都営浅草線": [
+  "JR总武线（各站停车）、都营浅草线",
+  "JR Sobu Local, Toei Asakusa"
+ ],
+ "浜町": [
+  "滨町",
+  "Hamacho"
+ ],
+ "浅草駅（TX）": [
+  "浅草站（TX）",
+  "Asakusa Station (TX)"
+ ],
+ "駅": [
+  "站",
+  " Station"
+ ],
+ "10 m未満": [
+  "不足10米",
+  "under 10 m"
+ ],
+ "約": [
+  "约",
+  "≈"
+ ],
+ "最寄り駅": [
+  "最近车站",
+  "Nearest"
+ ],
+ "直線": [
+  "直线",
+  "Direct"
+ ],
+ "会場位置未確定のため不明": [
+  "会场位置待定",
+  "Location pending"
+ ],
+ "ほか": [
+  "另有",
+  " +"
+ ],
+ "会場の最寄り駅を見る": [
+  "个会场，查看最近车站",
+  " more venues and stations"
+ ],
+ "浅草駅（つくばエクスプレス）": [
+  "浅草站（筑波快线）",
+  "Asakusa Station (Tsukuba Express)"
+ ],
+ "東京スカイツリー®": [
+  "东京晴空塔®",
+  "Tokyo Skytree®"
+ ],
+ "東京スカイツリー®の詳細": [
+  "东京晴空塔®详情",
+  "Tokyo Skytree® details"
+ ],
+ "Google マップで見る": [
+  "Google 地图",
+  "Google Maps"
+ ],
+ "Google マップで見る：": [
+  "Google 地图：",
+  "Google Maps: "
+ ],
+ "会期未定": [
+  "展期待定",
+  "Dates pending"
+ ],
+ "神野先生の推薦": [
+  "神野老师推荐",
+  "Prof. Jinno recommends"
+ ],
+ "本人の評価・解説": [
+  "作品评论与解说",
+  "Commentary"
+ ],
+ "神野先生の解説": [
+  "神野老师解说",
+  "Prof. Jinno explains"
+ ],
+ "会場での言及": [
+  "提及同场作品",
+  "Venue mentions"
+ ],
+ "神野先生が言及": [
+  "神野老师提及",
+  "Prof. Jinno mentions"
+ ],
+ "関連投稿・会期終了": [
+  "已结束",
+  "Ended"
+ ],
+ "神野先生の関連投稿を見る": [
+  "查看神野老师的相关帖子",
+  "Related post by Prof. Jinno"
+ ],
+ "神野先生のFacebook投稿を見る": [
+  "查看神野老师的 Facebook 原帖",
+  "Prof. Jinno on Facebook"
+ ],
+ "神野先生の作品解説": [
+  "神野老师的作品解说",
+  "Prof. Jinno’s commentary"
+ ],
+ "神野先生の投稿での言及": [
+  "神野老师提及的作品",
+  "Mentioned by Prof. Jinno"
+ ],
+ "神野先生の解説（会期終了）": [
+  "神野老师解说（已结束）",
+  "Prof. Jinno’s commentary (ended)"
+ ],
+ "会期について": [
+  "展期说明",
+  "Dates"
+ ],
+ "会場メモ": [
+  "参观提示",
+  "Visitor note"
+ ],
+ "投稿の要約・会場メモはアートマップ編集者によるものです。": [
+  "帖子摘要和参观提示由地图编辑整理。",
+  "Post summaries and visitor notes by the map editors."
+ ],
+ "作品・企画": [
+  "件作品与企划",
+  " listings"
+ ],
+ "全会期を表示": [
+  "全部展期",
+  "All dates"
+ ],
+ "確認済みの言及作品を、終了企画も含めて表示しています。推薦・解説・紹介は区別しています。": [
+  "含已结束的作品，推荐、解说和提及分别标注。",
+  "Includes past events. Recommendations, commentary and mentions are labeled separately."
+ ],
+ "終了・中止・会場未定の企画も含みます。": [
+  "含已结束、取消及会场待定的活动。",
+  "Includes ended, canceled and unconfirmed events."
+ ],
+ "確認済みの時間内にある作品。予約・臨時変更は公式案内へ。": [
+  "根据已确认的开放时间筛选。预约与临时变动请查官网。",
+  "Confirmed hours only. Check official listings for reservations and changes."
+ ],
+ "選択日の鑑賞候補を表示。休場は除外し、未確定情報は残しています。": [
+  "显示所选日期的作品，隐藏休馆项目，保留待确认项。",
+  "Closed venues are hidden. Unconfirmed events remain in the list."
+ ],
+ "の詳細": [
+  "详情",
+  " details"
+ ],
+ "関連企画": [
+  "相关企划",
+  "Related event"
+ ],
+ "行きたいから外す": [
+  "从想去移除",
+  "Remove from saved"
+ ],
+ "行きたいに保存": [
+  "加入想去",
+  "Save"
+ ],
+ "行きたい：": [
+  "想去：",
+  "Saved by: "
+ ],
+ "・予約／申込を確認": [
+  "·请确认预约",
+  " · Check booking"
+ ],
+ "・位置未確定": [
+  "·位置待定",
+  " · Location pending"
+ ],
+ "まだ「行きたい」作品がありません。": [
+  "还没有想去的作品。",
+  "No saved works yet."
+ ],
+ "作品の☆を押すと保存できます。": [
+  "点击作品旁的☆即可收藏。",
+  "Tap ☆ to save a work."
+ ],
+ "条件に合う作品がありません。": [
+  "没有符合条件的作品。",
+  "No matches."
+ ],
+ "日付やエリア、時刻の条件を変えてみてください。": [
+  "请调整日期、区域或时间。",
+  "Try a different date, area or time."
+ ],
+ "条件をリセット": [
+  "重置筛选",
+  "Reset filters"
+ ],
+ "外部地図で確認": [
+  "在外部地图查看",
+  "View map"
+ ],
+ "位置の精度について": [
+  "位置精度",
+  "Location accuracy"
+ ],
+ "会期": [
+  "展期",
+  "Dates"
+ ],
+ "（期間内に休止あり）": [
+  "（期间有暂停）",
+  " (with breaks)"
+ ],
+ "開場": [
+  "开放",
+  "Hours"
+ ],
+ "／最終入場": [
+  "／最后入场",
+  " / Last entry "
+ ],
+ "休場": [
+  "休馆",
+  "Closed"
+ ],
+ "曜": [
+  "",
+  ""
+ ],
+ "・祝日": [
+  "、节假日",
+  " & holidays"
+ ],
+ "（祝日は原則開催）": [
+  "（节假日原则上开放）",
+  " (usually open on holidays)"
+ ],
+ "個別の日程・会場条件を確認": [
+  "请确认各会场日程",
+  "Check venue schedule"
+ ],
+ "料金": [
+  "费用",
+  "Fee"
+ ],
+ "鑑賞目安": [
+  "建议时长",
+  "Visit"
+ ],
+ "分（編集上の目安）": [
+  "分钟（编辑估计）",
+  " min (estimate)"
+ ],
+ "予約・申込条件と残席は公式ページでご確認ください。この地図では予約を行いません。": [
+  "请在官网确认预约条件和余位。本站不办理预约。",
+  "Check booking rules and availability on the official site. This map does not take bookings."
+ ],
+ "★ 行きたいに保存済み": [
+  "★ 已加入想去",
+  "★ Saved"
+ ],
+ "☆ 行きたいに保存": [
+  "☆ 加入想去",
+  "☆ Save"
+ ],
+ "公式ページ・最新情報を確認": [
+  "查看官网最新信息",
+  "Official details and updates"
+ ],
+ "この作品の他の会場": [
+  "本作品其他会场",
+  "Other venues"
+ ],
+ "現在の条件に合う作品はありません。": [
+  "没有符合条件的作品。",
+  "No matches for these filters."
+ ],
+ "12月13日（日）10:00 集合": [
+  "12月13日（周日）10:00 集合",
+  "Sun, Dec 13 · Meet at 10:00"
+ ],
+ "この地図の利用者向けの集合予定です。芸術祭公式の集合案内ではありません。": [
+  "这是地图使用者的集合安排，并非艺术节官方通知。",
+  "A meet-up for map users, independent of the festival."
+ ],
+ "12/13（日）10:00 集合 ・": [
+  "12/13（周日）10:00 集合 ·",
+  "Dec 13 · Meet at 10:00 ·"
+ ],
+ "件": [
+  "件",
+  " more"
+ ],
+ "会場情報を見る": [
+  "查看会场",
+  "Venue info"
+ ],
+ "行きたい（": [
+  "想去（",
+  "Saved ("
+ ],
+ "グループ（": [
+  "群组（",
+  "Group ("
+ ],
+ "全会期": [
+  "全部展期",
+  "All dates"
+ ],
+ "・ 開場中": [
+  "· 开放中",
+  "· Open"
+ ],
+ "閉じる": [
+  "关闭",
+  "Close"
+ ],
+ "条件を変更": [
+  "更改条件",
+  "Edit filters"
+ ],
+ "読み込み失敗": [
+  "加载失败",
+  "Load failed"
+ ],
+ "データを読み込めません": [
+  "无法加载数据",
+  "Unable to load data"
+ ],
+ "通信環境をご確認のうえ、ページを再読み込みしてください。": [
+  "请检查网络并刷新页面。",
+  "Check your connection and reload."
+ ]
+}

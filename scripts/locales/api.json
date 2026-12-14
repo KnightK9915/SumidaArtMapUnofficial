@@ -1,0 +1,86 @@
+{
+ "コードは半角数字6桁で入力してください。": [
+  "请输入6位半角数字。",
+  "Enter six digits (0–9)."
+ ],
+ "名前を1〜24文字で入力してください。": [
+  "请输入1至24个字符的名称。",
+  "Use 1–24 characters."
+ ],
+ "入力が長すぎます。": [
+  "输入过长。",
+  "Input too long."
+ ],
+ "入力内容を確認してください。": [
+  "请检查输入。",
+  "Check your input."
+ ],
+ "試行回数が多いため、10分ほど待ってからお試しください。": [
+  "尝试次数过多，请约10分钟后重试。",
+  "Too many attempts. Try again in 10 minutes."
+ ],
+ "個人プロフィールを開いてください。": [
+  "请打开个人档案。",
+  "Open your profile."
+ ],
+ "個人コードでプロフィールを開き直してください。": [
+  "请用个人代码重新打开档案。",
+  "Reopen your profile with your personal code."
+ ],
+ "このグループには参加していません。": [
+  "你尚未加入此群组。",
+  "You have not joined this group."
+ ],
+ "共有機能を準備中です。しばらくしてからお試しください。": [
+  "共享功能暂不可用，请稍后重试。",
+  "Sharing is unavailable. Try again later."
+ ],
+ "対応していない操作です。": [
+  "不支持此操作。",
+  "Unsupported action."
+ ],
+ "同じサイトから操作してください。": [
+  "请在本站操作。",
+  "Use this site to continue."
+ ],
+ "ページを再読み込みしてください。": [
+  "请刷新页面。",
+  "Reload this page."
+ ],
+ "この個人コードは使用済みです。別のコードを選ぶか「プロフィールを開く」を使ってください。": [
+  "个人代码已使用，请更换或打开已有档案。",
+  "Code taken. Choose another or open your existing profile."
+ ],
+ "個人コードが見つかりません。新しく作る場合は「作成」を選んでください。": [
+  "找不到个人代码，请确认或创建档案。",
+  "Personal code not found. Check it or create a profile."
+ ],
+ "作品の一覧を確認してください。": [
+  "请检查作品列表。",
+  "Check the work list."
+ ],
+ "作品が見つかりません。": [
+  "找不到作品。",
+  "Work not found."
+ ],
+ "このグループコードは使用済みです。別のコードを選んでください。": [
+  "群组代码已使用，请更换。",
+  "Group code taken. Choose another."
+ ],
+ "グループが見つかりません。コードを確認してください。": [
+  "找不到群组，请核对代码。",
+  "Group not found. Check the code."
+ ],
+ "このグループは50人に達しています。": [
+  "该群组已达50人上限。",
+  "Group limit reached (50 people)."
+ ],
+ "ページが見つかりません。": [
+  "找不到页面。",
+  "Page not found."
+ ],
+ "通信に失敗しました。時間をおいて再度お試しください。": [
+  "连接失败，请稍后重试。",
+  "Connection failed. Try again later."
+ ]
+}

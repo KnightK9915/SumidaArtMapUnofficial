@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.local/
+node_modules/
+
+dist/server/
+.wrangler/
+wrangler.toml
+.env*
+.dev.vars*

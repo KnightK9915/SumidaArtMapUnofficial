@@ -1,0 +1,94 @@
+{
+ "通信に失敗しました。もう一度お試しください。": [
+  "网络错误，请重试。",
+  "Connection failed. Try again."
+ ],
+ "通信に失敗しました。": [
+  "网络错误。",
+  "Connection failed."
+ ],
+ "として利用中": [
+  "正在使用此档案",
+  " · Active profile"
+ ],
+ "プロフィール未設定": [
+  "未设置个人档案",
+  "No profile"
+ ],
+ "グループ・": [
+  "群组·",
+  "Group · "
+ ],
+ "グループ設定": [
+  "群组设置",
+  "Groups"
+ ],
+ "参加中のグループはありません": [
+  "尚未加入群组",
+  "No groups yet"
+ ],
+ "参加時の6桁コードをメンバーに確認": [
+  "请向成员确认6位加入代码",
+  "Ask a member for the six-digit code"
+ ],
+ "（自分）": [
+  "（我）",
+  " (you)"
+ ],
+ "件": [
+  "件",
+  " saved"
+ ],
+ "全員の行きたい": [
+  "所有人想去的作品",
+  "Everyone’s picks"
+ ],
+ "グループ未選択": [
+  "未选择群组",
+  "No group selected"
+ ],
+ "通信中…": [
+  "连接中…",
+  "Connecting…"
+ ],
+ "プロフィールを開きました。個人コードは大切に控えてください。": [
+  "已打开个人档案，请妥善保管个人代码。",
+  "Profile open. Keep your personal code safe."
+ ],
+ "グループを作成しました。6桁コードを一緒に回る人へ伝えてください。": [
+  "已创建群组，请将6位代码分享给同行者。",
+  "Group created. Share the six-digit group code with your companions."
+ ],
+ "グループに参加しました。": [
+  "已加入群组。",
+  "Joined the group."
+ ],
+ "保存できませんでした。通信状況をご確認ください。": [
+  "保存失败，请检查网络。",
+  "Could not save. Check your connection."
+ ],
+ "表示するグループを切り替えました。": [
+  "已切换群组。",
+  "Switched groups."
+ ],
+ "この端末の行きたいを追加しました。": [
+  "已导入本机收藏。",
+  "Imported saves from this device."
+ ],
+ "この端末でプロフィールを閉じました。個人コードで再び開けます。": [
+  "已在此设备关闭档案，可用个人代码重新打开。",
+  "Profile closed on this device. Use your code to reopen it."
+ ],
+ "グループから退出しました。個人の行きたいは残っています。": [
+  "已退出群组，个人收藏仍保留。",
+  "Left the group. Your saved works are unchanged."
+ ],
+ "共有情報を更新しました": [
+  "共享信息已更新",
+  "Shared picks updated"
+ ],
+ "更新できませんでした。通信状況をご確認ください。": [
+  "更新失败，请检查网络。",
+  "Update failed. Check your connection."
+ ]
+}

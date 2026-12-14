@@ -1,0 +1,86 @@
+{
+ "中止": [
+  "已取消",
+  "Canceled"
+ ],
+ "会期・会場要確認": [
+  "展期或会场待确认",
+  "Check dates and venue"
+ ],
+ "会期終了": [
+  "已结束",
+  "Ended"
+ ],
+ "会期前": [
+  "尚未开始",
+  "Upcoming"
+ ],
+ "展示期間外": [
+  "非展出期间",
+  "Outside exhibition dates"
+ ],
+ "実施日ではありません": [
+  "当天无活动",
+  "No event today"
+ ],
+ "祝日休場": [
+  "节假日休馆",
+  "Closed on holidays"
+ ],
+ "実施曜日ではありません": [
+  "当天不举办",
+  "No event on this weekday"
+ ],
+ "休場日": [
+  "休馆日",
+  "Closed today"
+ ],
+ "祝日の翌日休館": [
+  "节假日次日休馆",
+  "Closed after a holiday"
+ ],
+ "実施日・時刻要確認": [
+  "日期时间待确认",
+  "Check date and time"
+ ],
+ "開演時刻のみ確認": [
+  "仅确认开演时间",
+  "Start time only"
+ ],
+ "公開時刻要確認": [
+  "开放时间待确认",
+  "Check hours"
+ ],
+ "開場前": [
+  "尚未开放",
+  "Not open yet"
+ ],
+ "閉場": [
+  "已闭馆",
+  "Closed"
+ ],
+ "最終入場終了": [
+  "已停止入场",
+  "Last entry has passed"
+ ],
+ "開場時刻内・要予約確認": [
+  "开放中·请确认预约",
+  "Open · Check booking"
+ ],
+ "開場時刻内": [
+  "开放中",
+  "Open"
+ ],
+ "開演": [
+  "开演",
+  " start"
+ ],
+ "終日公開": [
+  "全天开放",
+  "Open all day"
+ ],
+ "時刻は公式案内で確認": [
+  "时间请查官网",
+  "Check official hours"
+ ]
+}

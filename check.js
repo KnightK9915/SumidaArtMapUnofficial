@@ -1,0 +1,43 @@
+const assert=require('node:assert/strict');
+const data=require('./dist/data.json'),{state}=require('./dist/core.js');
+const get=id=>data.works.find(w=>w.id===id);
+const check=(id,v,d,t)=>state(get(id),v,d,t);
+const audit=require('./dist/coverage.json');
+assert.equal(audit.total,135);assert.equal(audit.covered,135);
+assert.equal(new Set(audit.programs.map(p=>p.url)).size,135);
+for(const p of audit.programs){assert(p.recordIds.length);for(const id of p.recordIds)assert(get(id),p.url+' missing');}
+assert.equal(check('official-3421',get('official-3421').venues[0],'2026-12-12','15:00').open,true);
+assert.equal(check('official-3902',get('official-3902').venues[0],'2026-12-12','12:00').day,false);
+assert.equal(check('official-3902',get('official-3902').venues[0],'2026-12-13','12:00').open,false);
+assert.equal(check('official-7937',get('official-7937').venues[0],'2026-12-13','22:00').open,true);
+assert.equal(check('official-7937',get('official-7937').venues[0],'2026-12-12','22:00').day,false);
+assert.equal(get('official-3890').end,'2026-12-12');
+assert.equal(get('official-4006').end,'2027-02-21');
+for(const w of data.works){if(w.start&&w.end)assert(w.start<=w.end,w.id);}
+for(let i=1;i<=37;i++)assert(data.works.some(w=>w.code==='J'+i),'J'+i+' is missing');
+for(let i=1;i<=18;i++)assert(data.works.some(w=>w.code==='K'+i),'K'+i+' is missing');
+assert.equal(new Set(data.works.map(w=>w.id)).size,data.works.length);
+for(const w of data.works){assert(w.source.startsWith('https://sumida-artfest.jp/'));for(const v of w.venues)assert(data.venues[v],w.id+' venue missing');}
+assert.equal(check('J6','connect','2026-12-12','12:00').day,false);
+assert.equal(check('J6','connect','2026-12-13','12:00').open,true);
+assert.equal(check('J7','node','2026-12-13','18:30').open,true);
+assert.equal(check('J24','industry','2026-12-12','20:30').open,true);
+assert.equal(check('J24','industry','2026-12-12','21:30').open,false);
+assert.equal(check('J24','termina','2026-12-12','21:30').open,true);
+assert.equal(check('J3','industry','2026-12-12','18:00').open,false);
+assert.equal(check('J17','tarohachi','2026-12-12','16:30').open,false);
+assert.equal(check('J12','recovery','2026-12-12','16:40').open,false);
+assert.equal(check('J12','yutoriya','2026-12-12','16:40').open,true);
+assert.equal(check('J16','koyama','2026-11-20','12:00').day,false);
+assert.equal(check('J16','iron','2026-11-20','12:00').open,true);
+assert.equal(check('J30','farmnorth','2026-12-12','11:00').day,false);
+assert.equal(check('J30','farmnorth','2026-12-13','11:00').open,true);
+assert.equal(check('J30','farmnorth','2026-12-13','13:00').open,false);
+assert.equal(check('K10','nakazawa','2026-11-20','12:00').key,'cancelled');
+assert.equal(check('K18','wallsunknown','2026-12-13','12:00').key,'unknown');
+assert.equal(check('J15','welfare','2026-12-13','12:00').open,false);
+assert.equal(check('K12','stranger','2026-12-12','18:10').open,false);
+assert.equal(check('K12','stranger','2026-12-13','18:10').open,true);
+assert.equal(check('J22','chiba','2026-12-14','22:00').open,true);
+assert.equal(check('J4','tobu','2026-11-24','12:00').open,false);
+console.log('作品番号の網羅、参照整合性、休場・会場別時刻・最終入場・予約企画の判定を確認しました。');

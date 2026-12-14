@@ -1,0 +1,11 @@
+import {addLanguages} from './localize.mjs';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const types={html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',js:'text/javascript; charset=utf-8',json:'application/json; charset=utf-8'};
+const assets={};for(const name of ['index.html','style.css','language.css','language.js','location.js','app.js','core.js','map-pan.js','groups.js','data.json','coverage.html','coverage.json','jinno.html'])assets['/'+name]={type:types[name.split('.').at(-1)],body:await readFile('dist/'+name,'utf8')};
+addLanguages(assets);
+const data=JSON.parse(assets['/data.json'].body),ids=data.works.map(w=>w.id);
+assert.equal(ids.length,152);const code=`const ASSETS=${JSON.stringify(assets)};\nconst VALID_WORK_IDS=new Set(${JSON.stringify(ids)});\n`+await readFile('worker/api.mjs','utf8');
+await mkdir('dist/server',{recursive:true});await writeFile('dist/server/index.js',code);
+const mod=await import('data:text/javascript;base64,'+Buffer.from(code).toString('base64'));assert.equal(typeof mod.default.fetch,'function');
+console.log('Worker built: '+ids.length+' works, shared D1 API, '+Object.keys(assets).length+' assets');

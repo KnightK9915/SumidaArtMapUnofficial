@@ -1,0 +1,162 @@
+{
+ "公式ページの埋込地図に基づく概略位置": [
+  "根据官网地图估算",
+  "Approximate location from official map"
+ ],
+ "立花": [
+  "立花",
+  "Tachibana"
+ ],
+ "入口は現地の案内に従ってください。": [
+  "入口请遵照现场指引。",
+  "Follow signs for the entrance."
+ ],
+ "展示室は階段の上です。": [
+  "展厅在楼梯上方。",
+  "Exhibition room upstairs."
+ ],
+ "建築情報サイト Hilo-ba に基づく建物の概略位置": [
+  "参考建筑网站 Hilo-ba 的大致位置",
+  "Approximate building location from Hilo-ba"
+ ],
+ "文花・京島": [
+  "文花·京岛",
+  "Bunka / Kyojima"
+ ],
+ "曳舟・東向島": [
+  "曳舟·东向岛",
+  "Hikifune / Higashi-mukojima"
+ ],
+ "八広・東墨田": [
+  "八广·东墨田",
+  "Yahiro / Higashi-sumida"
+ ],
+ "公式埋込地図の中心を表示。住所を優先し、外部地図で目的地を再確認してください。": [
+  "显示官网地图中心，请优先参考地址并用外部地图核对。",
+  "Pin at center of official map. Use the address to confirm directions."
+ ],
+ "両国・錦糸町": [
+  "两国·锦丝町",
+  "Ryogoku / Kinshicho"
+ ],
+ "鐘ヶ淵・堤通": [
+  "钟渊·堤通",
+  "Kanegafuchi / Tsutsumidori"
+ ],
+ "予約者向け会場。地図は周辺の目安です。": [
+  "仅限预约，地图仅示意周边。",
+  "Reservations only. Approximate area shown."
+ ],
+ "広域のため代表地点を表示。": [
+  "范围较广，仅标代表地点。",
+  "Representative point for a wider area."
+ ],
+ "向島・押上": [
+  "向岛·押上",
+  "Mukojima / Oshiage"
+ ],
+ "線状の会場。ピンは代表地点です。": [
+  "沿线分布，仅标代表地点。",
+  "Representative point along a route."
+ ],
+ "位置未確定": [
+  "位置待定",
+  "Location pending"
+ ],
+ "集合地点は公開されていないためピンを置いていません。": [
+  "集合地点未公布，未标记。",
+  "Meeting point undisclosed. No pin."
+ ],
+ "集合地点未確定。代表地点の推測ピンは置いていません。": [
+  "集合地点待定，未标记。",
+  "Meeting point pending. No pin."
+ ],
+ "広域開催・集合場所は公式案内を確認。": [
+  "跨区域活动，集合地点见官网。",
+  "Multiple sites. Check official meeting point."
+ ],
+ "会場未定": [
+  "会场待定",
+  "Venue pending"
+ ],
+ "会場未確定・広域": [
+  "会场待定或跨区域",
+  "Pending / multiple sites"
+ ],
+ "運行路線・広域開催・オンライン企画は単一のピンに置き換えていません。": [
+  "列车、跨区域及线上活动不标单一地点。",
+  "No single pin for trains, area-wide or online programs."
+ ],
+ "公式埋込地図の中心に基づく概略位置": [
+  "取自官方地图中心的大致位置",
+  "Approximate center of official map"
+ ],
+ "公式追加会場": [
+  "官网补充会场",
+  "Additional official venues"
+ ],
+ "複数会場の企画は会場ごとの日程を公式ページで確認。": [
+  "多个会场的日程请分别查看官网。",
+  "Check the official schedule for each venue."
+ ],
+ "東京スカイツリーの代表位置": [
+  "东京晴空塔参考位置",
+  "Tokyo Skytree landmark"
+ ],
+ "屋外からのライティング鑑賞。展望台の営業時間とは別です。": [
+  "请在户外观赏灯光。展望台另有开放时间。",
+  "View outdoors. Observation deck hours differ."
+ ],
+ "東武博物館の入館料が必要": [
+  "需付东武博物馆门票",
+  "Tobu Museum admission required"
+ ],
+ "無料": [
+  "免费",
+  "Free"
+ ],
+ "無料\n※工芸体験は有料": [
+  "免费，工艺体验另收费",
+  "Free except craft workshops"
+ ],
+ "一部有料": [
+  "部分收费",
+  "Some fees"
+ ],
+ "有料": [
+  "收费",
+  "Paid"
+ ],
+ "有料\n事前予約\n予約はこちら": [
+  "收费，需提前在官网预约",
+  "Paid. Book on the official page."
+ ],
+ "原則無料": [
+  "原则上免费",
+  "Generally free"
+ ],
+ "5,000円（税込・お一人様）\n募集人数　50名限定": [
+  "每人5000日元含税，限50人",
+  "¥5,000 per person incl. tax. Limit 50."
+ ],
+ "無料（東京スカイツリー入場の際は入場料が必要）": [
+  "免费，进入东京晴空塔需另购门票",
+  "Free. Skytree entry costs extra."
+ ],
+ "児童遊園は屋外。店内展示は珈琲店の営業中（8:30–18:00、主に木〜月・第1第3火）。店休日を要確認。": [
+  "儿童公园在户外。咖啡店展览为营业时间内（8:30–18:00，通常周四至周一及第1、3周二），请核对休息日。",
+  "Outdoor playground. Café show during opening hours (8:30–18:00, usually Thu–Mon and first and third Tue). Check closures."
+ ],
+ "土日・祝日、30分交代制。予約者に詳細案内。": [
+  "周末及节假日每30分钟一场，详情通知预约者。",
+  "Weekends and holidays, 30-minute sessions. Details sent to participants."
+ ],
+ "第2部。PDFの開始日から変更。": [
+  "第2部，开始日已较PDF变更。",
+  "Part 2. Start date changed since the PDF."
+ ],
+ "公演のみの券あり。受付18:30–19:00。": [
+  "有单场演出票，报到18:30–19:00。",
+  "Show-only tickets available. Check in 18:30–19:00."
+ ]
+}

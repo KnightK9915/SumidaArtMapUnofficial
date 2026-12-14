@@ -1,0 +1,1110 @@
+{
+  "checked": "2026-12-09",
+  "source": "https://sumida-artfest.jp/programs/",
+  "total": 135,
+  "covered": 135,
+  "added": 90,
+  "categories": {
+    "自主企画": 29,
+    "公募プロジェクト": 18,
+    "共催企画": 21,
+    "連携企画": 67
+  },
+  "programs": [
+    {
+      "title": "わたしたちがつくるのは、",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/143/",
+      "recordIds": [
+        "J5",
+        "J6",
+        "J7"
+      ]
+    },
+    {
+      "title": "食いっぱぐれない明日",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/145/",
+      "recordIds": [
+        "J28",
+        "J29",
+        "J30",
+        "J31-bubble",
+        "J31-drops",
+        "J31-air",
+        "J32-energy",
+        "J32-thermal",
+        "J33",
+        "J34",
+        "J34-symphony"
+      ]
+    },
+    {
+      "title": "ミュージックチャンネル ホンジョ 7 FUSHIGI",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/171/",
+      "recordIds": [
+        "J35"
+      ]
+    },
+    {
+      "title": "みんなが社会のアーティスト　すみだテレビ",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/173/",
+      "recordIds": [
+        "J20"
+      ]
+    },
+    {
+      "title": "いしふみのかげふみ",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/147/",
+      "recordIds": [
+        "J17"
+      ]
+    },
+    {
+      "title": "写真展示「すみだのひとびと」",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/149/",
+      "recordIds": [
+        "J3"
+      ]
+    },
+    {
+      "title": "色をまとい、夢を縫う",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/151/",
+      "recordIds": [
+        "J19"
+      ]
+    },
+    {
+      "title": "おしえて!だいじなモノ・コト プロジェクト",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/2932/",
+      "recordIds": [
+        "J24"
+      ]
+    },
+    {
+      "title": "すみだ鉄道「見立て線」開通",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/177/",
+      "recordIds": [
+        "J4"
+      ]
+    },
+    {
+      "title": "墨田の記号",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/179/",
+      "recordIds": [
+        "J22"
+      ]
+    },
+    {
+      "title": "水神の杜へ",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/155/",
+      "recordIds": [
+        "J8"
+      ]
+    },
+    {
+      "title": "向かいのきたん",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/153/",
+      "recordIds": [
+        "J18"
+      ]
+    },
+    {
+      "title": "梅若はまだ帰らない。",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/157/",
+      "recordIds": [
+        "J2"
+      ]
+    },
+    {
+      "title": "すみだのうわさプロジェクト",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/185/",
+      "recordIds": [
+        "J36"
+      ]
+    },
+    {
+      "title": "五彩睦の部活動",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/5526/",
+      "recordIds": [
+        "official-5526"
+      ]
+    },
+    {
+      "title": "KOSUGE1-16「どんどこ！巨大紙相撲～北斎すみゆめ場所」",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/1976/",
+      "recordIds": [
+        "J14"
+      ]
+    },
+    {
+      "title": "祭談義",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/5524/",
+      "recordIds": [
+        "official-5524"
+      ]
+    },
+    {
+      "title": "すみだ創造力の学校プロジェクト2026",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/219/",
+      "recordIds": [
+        "J15"
+      ]
+    },
+    {
+      "title": "ブリッジ！-アートと社会福祉のあわいのなかで-",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/159/",
+      "recordIds": [
+        "J9",
+        "J10",
+        "J11",
+        "J12"
+      ]
+    },
+    {
+      "title": "ケアと演技",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/161/",
+      "recordIds": [
+        "J26"
+      ]
+    },
+    {
+      "title": "TRIPHONY SYMPHONY",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/165/",
+      "recordIds": [
+        "J27"
+      ]
+    },
+    {
+      "title": "＜解放されたプロメテウス＞のための祭壇",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/163/",
+      "recordIds": [
+        "J25"
+      ]
+    },
+    {
+      "title": "ありあわせの風景",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/181/",
+      "recordIds": [
+        "J21"
+      ]
+    },
+    {
+      "title": "ブラックマーケット アンド ザ フォーム",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/217/",
+      "recordIds": [
+        "J16"
+      ]
+    },
+    {
+      "title": "謎音－忘却の川－",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/167/",
+      "recordIds": [
+        "J1"
+      ]
+    },
+    {
+      "title": "すみゆめ踊行列：SUMIBON",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/3143/",
+      "recordIds": [
+        "J37"
+      ]
+    },
+    {
+      "title": "沢村澄子の書 2014-2026",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/175/",
+      "recordIds": [
+        "J23"
+      ]
+    },
+    {
+      "title": "五彩市",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/5530/",
+      "recordIds": [
+        "official-5530"
+      ]
+    },
+    {
+      "title": "「歓喜の歌」～すみだ特別編～",
+      "category": "自主企画",
+      "url": "https://sumida-artfest.jp/programs/169/",
+      "recordIds": [
+        "J13"
+      ]
+    },
+    {
+      "title": "S×M×音 【スモオト】 ―相撲太鼓×打楽器×リズム― 音のパビリオンinすみだ",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1988/",
+      "recordIds": [
+        "K14"
+      ]
+    },
+    {
+      "title": "「湯につかり、写真に沈む」",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1978/",
+      "recordIds": [
+        "K6"
+      ]
+    },
+    {
+      "title": "すんだ風とお月さま",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1992/",
+      "recordIds": [
+        "K17"
+      ]
+    },
+    {
+      "title": "着地？",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1984/",
+      "recordIds": [
+        "K2"
+      ]
+    },
+    {
+      "title": "シニフィエ「百合鴎」",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1986/",
+      "recordIds": [
+        "K13"
+      ]
+    },
+    {
+      "title": "キラキラ路地の窓越しに★ことばと記憶の採集",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2006/",
+      "recordIds": [
+        "K7"
+      ]
+    },
+    {
+      "title": "本所七不思議前衛舞踊作品集",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1990/",
+      "recordIds": [
+        "K15"
+      ]
+    },
+    {
+      "title": "PANCETTA WALK IN SUMIDA",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1980/",
+      "recordIds": [
+        "K1"
+      ]
+    },
+    {
+      "title": "働くカラダのためのダンスな体",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2012/",
+      "recordIds": [
+        "K11"
+      ]
+    },
+    {
+      "title": "吾嬬町綺譚",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1996/",
+      "recordIds": [
+        "K9"
+      ]
+    },
+    {
+      "title": "隅田川を眺めるプロジェクト ver.2",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1994/",
+      "recordIds": [
+        "K16"
+      ]
+    },
+    {
+      "title": "「墨田に生きる個の五彩」ケア記録からこぼれ落ちてゆくもの",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2002/",
+      "recordIds": [
+        "K5"
+      ]
+    },
+    {
+      "title": "第二次世界大戦（東京大空襲）を素描する",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1982/",
+      "recordIds": [
+        "K8"
+      ]
+    },
+    {
+      "title": "女人四股ダンス",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2008/",
+      "recordIds": [
+        "K3"
+      ]
+    },
+    {
+      "title": "澱（ヨド）を縫う、雨を撫でる　【中止】",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2004/",
+      "recordIds": [
+        "K10"
+      ]
+    },
+    {
+      "title": "すみだ幻影アクアリウム",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2010/",
+      "recordIds": [
+        "K4"
+      ]
+    },
+    {
+      "title": "「知らない顔 ： 隅田川にて」　―〈隅田川〉にまつわるワークショップと短編映像の上映とトーク",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/1998/",
+      "recordIds": [
+        "K12"
+      ]
+    },
+    {
+      "title": "コンクリから緑の回廊へ-ブロック塀ハンマー解体協会",
+      "category": "公募プロジェクト",
+      "url": "https://sumida-artfest.jp/programs/2000/",
+      "recordIds": [
+        "K18"
+      ]
+    },
+    {
+      "title": "東武亀戸線 デザインラッピングトレイン",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3435/",
+      "recordIds": [
+        "official-3435"
+      ]
+    },
+    {
+      "title": "墨田区平和福祉都市づくり宣言「28万人の平和メッセージ」",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3449/",
+      "recordIds": [
+        "official-3449"
+      ]
+    },
+    {
+      "title": "レイクランド大学・ジャパン Little Free Library（小さな無料図書館）",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3417/",
+      "recordIds": [
+        "official-3417"
+      ]
+    },
+    {
+      "title": "SUMIDA DOT TO DOT ～だれかの刺した点が、世界と、世代を超えてつながる～",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3419/",
+      "recordIds": [
+        "official-3419"
+      ]
+    },
+    {
+      "title": "写真でつながる墨田区フォトコンテスト2026",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3445/",
+      "recordIds": [
+        "official-3445"
+      ]
+    },
+    {
+      "title": "子ども向けアートなものづくりワークショップ展示",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3441/",
+      "recordIds": [
+        "official-3441"
+      ]
+    },
+    {
+      "title": "まちなかボラードアート",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3431/",
+      "recordIds": [
+        "official-3431"
+      ]
+    },
+    {
+      "title": "千葉大学　「触る（ふれる）文化財　３Dプロジェクト」",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3423/",
+      "recordIds": [
+        "official-3423"
+      ]
+    },
+    {
+      "title": "開館10周年記念 特別展ベスト オブ すみだ北斎美術館―隅田川両岸景色図巻と名品―",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3415/",
+      "recordIds": [
+        "official-3415"
+      ]
+    },
+    {
+      "title": "公民学連携事業「まちなかコラボレーションアート」",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3427/",
+      "recordIds": [
+        "official-3427"
+      ]
+    },
+    {
+      "title": "すみだ五彩の芸術祭×トリフォニーホール 特別企画",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3413/",
+      "recordIds": [
+        "official-3413"
+      ]
+    },
+    {
+      "title": "第73回墨田区文化祭",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3447/",
+      "recordIds": [
+        "official-3447"
+      ]
+    },
+    {
+      "title": "千葉大学 区民向け公開講座「現代アートと社会」「地域とアートの未来」 ほか",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3443/",
+      "recordIds": [
+        "official-3443"
+      ]
+    },
+    {
+      "title": "未来のキャンパス デザイン＆メタバース体験",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3437/",
+      "recordIds": [
+        "official-3437"
+      ]
+    },
+    {
+      "title": "千葉工業大学　隕石アート展 ― 宇宙が生み出した美の世界 ―",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3429/",
+      "recordIds": [
+        "official-3429"
+      ]
+    },
+    {
+      "title": "100万人のクラシックライブ",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/7648/",
+      "recordIds": [
+        "official-7648"
+      ]
+    },
+    {
+      "title": "Alien Perspective Project in SUMIDA～宇宙人の視点から墨田をみてみる～",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3439/",
+      "recordIds": [
+        "official-3439"
+      ]
+    },
+    {
+      "title": "スマイルフェスティバルアート展",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3453/",
+      "recordIds": [
+        "official-3453"
+      ]
+    },
+    {
+      "title": "大江戸すみだ職人展",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3451/",
+      "recordIds": [
+        "official-3451"
+      ]
+    },
+    {
+      "title": "江戸落語の再興 「令和版 噺の会」",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3425/",
+      "recordIds": [
+        "official-3425"
+      ]
+    },
+    {
+      "title": "すみだ五彩 美音（びおん）アート＆コンサート",
+      "category": "共催企画",
+      "url": "https://sumida-artfest.jp/programs/3421/",
+      "recordIds": [
+        "official-3421"
+      ]
+    },
+    {
+      "title": "児童館・コミュニティ会館事業",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3994/",
+      "recordIds": [
+        "official-3994"
+      ]
+    },
+    {
+      "title": "すみだに咲く、みんなの心の五彩（ごさい）花火\n～想いをつなぐ「ありがとうアート」～",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3934/",
+      "recordIds": [
+        "official-3934"
+      ]
+    },
+    {
+      "title": "北斎祭り",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3944/",
+      "recordIds": [
+        "official-3944"
+      ]
+    },
+    {
+      "title": "すみだは住みよう",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3948/",
+      "recordIds": [
+        "official-3948"
+      ]
+    },
+    {
+      "title": "錦糸町ノスタルジー",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4024/",
+      "recordIds": [
+        "official-4024"
+      ]
+    },
+    {
+      "title": "各種展示会 （グループ展、個展等）",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3908/",
+      "recordIds": [
+        "official-3908"
+      ]
+    },
+    {
+      "title": "京成線にのって　ももんちゃんがやってきた",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4014/",
+      "recordIds": [
+        "official-4014"
+      ]
+    },
+    {
+      "title": "一軒家カフェikkA&甘夏書店マンスリーイベント",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3924/",
+      "recordIds": [
+        "official-3924"
+      ]
+    },
+    {
+      "title": "オリーブ薬局×AkiTOOON ART in 薬局展「くすりと美術の交差点」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3932/",
+      "recordIds": [
+        "official-3932"
+      ]
+    },
+    {
+      "title": "写真展 「ともに」 （プレ写真展）",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3916/",
+      "recordIds": [
+        "official-3916"
+      ]
+    },
+    {
+      "title": "第79回墨田区民スポーツ祭総合開会式",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3980/",
+      "recordIds": [
+        "official-3980"
+      ]
+    },
+    {
+      "title": "オリジナルミュージカル「HOKUSAI ラプソディア」〜北斎＠江戸庶民〜",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3898/",
+      "recordIds": [
+        "official-3898"
+      ]
+    },
+    {
+      "title": "U25 Art Contest 展",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3922/",
+      "recordIds": [
+        "official-3922"
+      ]
+    },
+    {
+      "title": "trail",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3926/",
+      "recordIds": [
+        "official-3926"
+      ]
+    },
+    {
+      "title": "特別資料展示「あのひとの文字－直筆から見えるもの－」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4010/",
+      "recordIds": [
+        "official-4010"
+      ]
+    },
+    {
+      "title": "思いっきりアートdeあそぼ！\n～手足で感じる北斎巨大アート＆わくわく体験ブース～",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3904/",
+      "recordIds": [
+        "official-3904"
+      ]
+    },
+    {
+      "title": "第218回すみだ文化講座「地域紙『すみだ報知』の制作秘話＜取材で見えるすみだの魅力と記者の仕事とは＞」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4012/",
+      "recordIds": [
+        "official-4012"
+      ]
+    },
+    {
+      "title": "START Box 白鬚オープンアトリエ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3902/",
+      "recordIds": [
+        "official-3902"
+      ]
+    },
+    {
+      "title": "新日本フィル まちかどコンサート／まちかどワークショップ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3956/",
+      "recordIds": [
+        "official-3956"
+      ]
+    },
+    {
+      "title": "紙と向き合う、製本工場のワークショップ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3942/",
+      "recordIds": [
+        "official-3942"
+      ]
+    },
+    {
+      "title": "「すみだのまちの映画館」づくりプロジェクト",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3936/",
+      "recordIds": [
+        "official-3936"
+      ]
+    },
+    {
+      "title": "すみなかまつり",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4022/",
+      "recordIds": [
+        "official-4022"
+      ]
+    },
+    {
+      "title": "ART ARCADE TOKYO",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3952/",
+      "recordIds": [
+        "official-3952"
+      ]
+    },
+    {
+      "title": "墨田空想展 文景/写景",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3946/",
+      "recordIds": [
+        "official-3946"
+      ]
+    },
+    {
+      "title": "すみだの埋蔵品",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4016/",
+      "recordIds": [
+        "official-4016"
+      ]
+    },
+    {
+      "title": "観戦型ダンス公演 Organized Play",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3896/",
+      "recordIds": [
+        "official-3896"
+      ]
+    },
+    {
+      "title": "企画展「局舎の窓から射す陽光（ひかり）～逓信建築の機能美～」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3938/",
+      "recordIds": [
+        "official-3938"
+      ]
+    },
+    {
+      "title": "すみだまつり内スポーツパーク",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3982/",
+      "recordIds": [
+        "official-3982"
+      ]
+    },
+    {
+      "title": "企画展「東京都文化財指定記念展示 護国寺五百羅漢図展」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4008/",
+      "recordIds": [
+        "official-4008"
+      ]
+    },
+    {
+      "title": "写真展「ripples」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3914/",
+      "recordIds": [
+        "official-3914"
+      ]
+    },
+    {
+      "title": "絵本作家いしかわこうじさんのおはなし会＆ワークショップ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4018/",
+      "recordIds": [
+        "official-4018"
+      ]
+    },
+    {
+      "title": "令和8年度 第51回すみだまつり・第56回こどもまつり",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3978/",
+      "recordIds": [
+        "official-3978"
+      ]
+    },
+    {
+      "title": "ダンス・ダイアリー・ダイアローグ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3894/",
+      "recordIds": [
+        "official-3894"
+      ]
+    },
+    {
+      "title": "INISHIE～古～五の巻 本所異聞",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3906/",
+      "recordIds": [
+        "official-3906"
+      ]
+    },
+    {
+      "title": "すみだまるごとシネマ2026・すみだパークシネマフェスティバル",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3968/",
+      "recordIds": [
+        "official-3968"
+      ]
+    },
+    {
+      "title": "橘マルシェ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3890/",
+      "recordIds": [
+        "official-3890"
+      ]
+    },
+    {
+      "title": "BIG SHIPランチ＆コンサート 2026 年度\n「演奏家の船出 応援コンサート」、他",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3940/",
+      "recordIds": [
+        "official-3940"
+      ]
+    },
+    {
+      "title": "銭湯背景画ペンキ絵ワークショップ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3976/",
+      "recordIds": [
+        "official-3976"
+      ]
+    },
+    {
+      "title": "まちのかばんやさん.smd 松屋浅草会場",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3928/",
+      "recordIds": [
+        "official-3928"
+      ]
+    },
+    {
+      "title": "すみだストリートジャズフェスティバル2026",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3966/",
+      "recordIds": [
+        "official-3966"
+      ]
+    },
+    {
+      "title": "BIGSHIPまつり",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3970/",
+      "recordIds": [
+        "official-3970"
+      ]
+    },
+    {
+      "title": "第14回 吾嬬の里オータムフェスタ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3972/",
+      "recordIds": [
+        "official-3972"
+      ]
+    },
+    {
+      "title": "障害者（児）スポーツ・レクリエーション大会",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3984/",
+      "recordIds": [
+        "official-3984"
+      ]
+    },
+    {
+      "title": "すみだ景観フォーラム講演会「隅田川　夜の橋」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3996/",
+      "recordIds": [
+        "official-3996"
+      ]
+    },
+    {
+      "title": "すみだ文化講座「デザインされ続ける切手の歴史」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4026/",
+      "recordIds": [
+        "official-4026"
+      ]
+    },
+    {
+      "title": "オフィス・アプローズオペラ公演 『カルメン』",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3910/",
+      "recordIds": [
+        "official-3910"
+      ]
+    },
+    {
+      "title": "ユートリヤ祭2026",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3974/",
+      "recordIds": [
+        "official-3974"
+      ]
+    },
+    {
+      "title": "すみだ文化講座「鬼平Walk～ゆかりの地ガイドツアーを図書館で疑似体験～」\n地域特別展示「鬼平walk～鬼平犯科帳ゆかりの地めぐり」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4020/",
+      "recordIds": [
+        "official-4020"
+      ]
+    },
+    {
+      "title": "東京下町回遊 竹あかり",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3964/",
+      "recordIds": [
+        "official-3964"
+      ]
+    },
+    {
+      "title": "ハロカルホリデーすみだ　子ども体験フェス",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3992/",
+      "recordIds": [
+        "official-3992"
+      ]
+    },
+    {
+      "title": "東京下町回遊 竹あかり 水上コンサート＆ミュージッククルーズ",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3960/",
+      "recordIds": [
+        "official-3960"
+      ]
+    },
+    {
+      "title": "きんしぼり公園であそぼー！３",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4000/",
+      "recordIds": [
+        "official-4000"
+      ]
+    },
+    {
+      "title": "雨水と植物をめぐるスタンプラリー",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4002/",
+      "recordIds": [
+        "official-4002"
+      ]
+    },
+    {
+      "title": "押上北口・駅まえ活用実験",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3998/",
+      "recordIds": [
+        "official-3998"
+      ]
+    },
+    {
+      "title": "MEET SUMIDA 2026 ～すみだの「人」「技」「もの」に出会う～",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3986/",
+      "recordIds": [
+        "official-3986"
+      ]
+    },
+    {
+      "title": "江戸の算術で遊ぼう！北斎の紙芝居と折り紙体験",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3920/",
+      "recordIds": [
+        "official-3920"
+      ]
+    },
+    {
+      "title": "SUMIDA光のナイトガーデン",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3990/",
+      "recordIds": [
+        "night-garden"
+      ]
+    },
+    {
+      "title": "スミファ2026",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3988/",
+      "recordIds": [
+        "official-3988"
+      ]
+    },
+    {
+      "title": "演劇公演「博多湾岸台風小僧2026」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3900/",
+      "recordIds": [
+        "official-3900"
+      ]
+    },
+    {
+      "title": "第18回 神田 紅 独演会\n― すみだゆかりの物語 ―",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3918/",
+      "recordIds": [
+        "official-3918"
+      ]
+    },
+    {
+      "title": "「見番で学ぶ〜向島花街の歴史と芸妓踊り・和楽器〜」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3962/",
+      "recordIds": [
+        "official-3962"
+      ]
+    },
+    {
+      "title": "MOA美術館墨田児童作品展",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4004/",
+      "recordIds": [
+        "official-4004"
+      ]
+    },
+    {
+      "title": "寺宝公開「空間を彩る＿襖絵と屏風絵の世界」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4211/",
+      "recordIds": [
+        "official-4211"
+      ]
+    },
+    {
+      "title": "浪曲地歌「初代高砂浦五郎」全段上演 in 両国",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3950/",
+      "recordIds": [
+        "official-3950"
+      ]
+    },
+    {
+      "title": "企画展「博物館法制定75周年記念 板碑−中世すみだの祈りのかたち－」",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/4006/",
+      "recordIds": [
+        "official-4006"
+      ]
+    },
+    {
+      "title": "葛飾北斎作品をイメージした特別ライティングの点灯",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/7937/",
+      "recordIds": [
+        "official-7937"
+      ]
+    },
+    {
+      "title": "第44回そよかぜつながるフェス",
+      "category": "連携企画",
+      "url": "https://sumida-artfest.jp/programs/3958/",
+      "recordIds": [
+        "official-3958"
+      ]
+    }
+  ]
+}
