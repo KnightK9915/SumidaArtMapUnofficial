@@ -96,15 +96,32 @@ npm start       # ビルドしてから http://127.0.0.1:8766/ で起動
 
 既存のコードは、長い 1 行や短い変数名を使った詰めた書き方です。**この書き方を保ってください。** ファイル全体を整形すると差分が読めなくなります。必要がない限り、フレームワーク、バンドラー、新しい依存を追加しないでください。
 
-## リリース
+## 変更の提出
 
-- **GitHub：** https://github.com/KnightK9915/SumidaArtMapUnofficial （既定ブランチは `main`）
-- **リリースの作り方：**
-  1. リポジトリの中身を `SumidaArtMapUnofficial-<バージョン>/` フォルダーに入れ、ZIP にします。`.git`、`node_modules`、`.local`、`dist/server` は含めません。1.0.0 の ZIP もこの構成です。
-  2. `package.json` と README の見出しのバージョンを更新します。
-  3. `gh release create v<バージョン> <zip>` で公開します。
-- **ZIP は git にコミットしません。**
-- **Cloudflare への公開（任意）：** README の「新規公開」に従います。`wrangler.toml` は gitignore 済みなので、`wrangler.example.toml` をコピーして `database_id` を設定します。**`wrangler.toml`、`.env*`、`.dev.vars*`、`.local/` は、コミットにも ZIP にも含めないでください。**
+- 本家リポジトリは https://github.com/KnightK9915/SumidaArtMapUnofficial です。既定ブランチは `main` です。
+- 本家に書き込み権限がない場合は、fork してブランチを作り、`npm test` がすべて PASS することを確認してから、本家の `main` に Pull Request を出してください。
+- PR には、何を変えたか、データの件数が変わったか、翻訳を追加したかを書いてください。
+- エージェントは、`main` への直接 push、タグの作成、Release の公開を、人の指示なしに行わないでください。
+
+## リリース（メンテナー向け）
+
+本家の Release を作るのはリポジトリの所有者だけです。コントリビューターは PR まで行えば十分です。
+
+1. `package.json` と README の見出しのバージョンを更新し、`main` にマージします。
+2. リポジトリの中身を `SumidaArtMapUnofficial-<バージョン>/` フォルダーに入れ、ZIP にします。`.git`、`node_modules`、`.local`、`dist/server`、`wrangler.toml` は含めません。1.0.0 の ZIP もこの構成です。
+3. `gh release create v<バージョン> <zip> --repo <所有者>/<リポジトリ>` で公開します。fork で作業しているときは、`--repo` で公開先を必ず確認してください。
+
+ZIP は git にコミットしません。
+
+## 自分の環境への公開（任意）
+
+fork して自分で公開する場合は、本家と混同されないように名前を変えてください。Release、Worker 名、公開 URL が対象です。非公式であることの表示と、出典の記載は残してください。
+
+Cloudflare には自分のアカウントで公開します。手順は README の「新規公開」にあります。
+
+- `wrangler.toml` は gitignore 済みです。`wrangler.example.toml` をコピーし、`name` を他と重ならない名前に、`database_id` を自分の D1 の ID に変更します。
+- D1 のデータは公開先ごとに別々です。本家や他の公開先のグループ情報は引き継がれません。
+- **`wrangler.toml`、`.env*`、`.dev.vars*`、`.local/` は、コミットにも ZIP にも含めないでください。**
 
 ## 内容と権利
 
